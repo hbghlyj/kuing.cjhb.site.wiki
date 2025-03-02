@@ -1,1 +1,1 @@
-Welcome to the kuing.cjhb.site wiki!
+Welcome to the https://kuing.cjhb.site wiki!
