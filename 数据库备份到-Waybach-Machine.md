@@ -1,3 +1,6 @@
+需要手动将数据库备份到 Waybach Machine
+
+以下 HTML 页面可查看最新备份时间
 ```html
 <!DOCTYPE html>
 <html lang="en">
