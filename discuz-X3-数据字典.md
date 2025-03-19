@@ -1,3 +1,8 @@
+3/19/2025 导出的 kuing.cjhb.site 的 MySQL 数据字典
+[kuing.cjhb.site _ localhost _ ultrax _ phpMyAdmin 5.2.1deb3.pdf](https://github.com/user-attachments/files/19340223/kuing.cjhb.site._.localhost._.ultrax._.phpMyAdmin.5.2.1deb3.pdf)
+
+以下是官方的
+
 pre_common_admincp_cmenu  后台菜单收藏表
 <table style="border-collapse:collapse;mso-table-layout-alt:fixed;padding:0.0000pt 5.4000pt 0.0000pt 5.4000pt ; "><tbody><tr style="height:15.6000pt; "><th><span>字段名</span></th><th><span>数据类型</span></th><th><span>默认值</span></th>
 <th><span>允许非空</span></th>
