@@ -40,9 +40,9 @@
             table.appendChild(newRow);
         };
 
-        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_monday.sql.gz', 'Monday');
-        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_wednesday.sql.gz', 'Wednesday');
-        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_friday.sql.gz', 'Friday');
+        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_monday.sql.gz', 'monday');
+        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_wednesday.sql.gz', 'wednesday');
+        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_friday.sql.gz', 'friday');
     </script>
 </body>
 </html>
