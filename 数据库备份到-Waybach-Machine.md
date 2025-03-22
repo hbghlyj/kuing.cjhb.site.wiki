@@ -16,9 +16,9 @@
     <script>
         const table = document.querySelector('table');
 
-        const addRowForBackup = (url, day) => {
+        const addRowForBackup = (day) => {
             const newRow = document.createElement('tr');
-            fetch(url, { cache: 'no-store' })
+            fetch(`https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_${day}.sql.gz`, { cache: 'no-store' })
             .then(response => response.json())
             .then(data => {
                 const closest = data.archived_snapshots.closest;
@@ -40,9 +40,9 @@
             table.appendChild(newRow);
         };
 
-        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_monday.sql.gz', 'monday');
-        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_wednesday.sql.gz', 'wednesday');
-        addRowForBackup('https://archive.org/wayback/available?url=https://kuing.cjhb.site/uc_server/data/backup_friday.sql.gz', 'friday');
+        addRowForBackup('monday');
+        addRowForBackup('wednesday');
+        addRowForBackup('friday');
     </script>
 </body>
 </html>
