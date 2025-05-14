@@ -2,7 +2,7 @@ Assuming the table you want to query is named `your_table_name`, here's the MySQ
 
 ```sql
 SELECT *
-FROM your_table_name
+FROM pre_forum_post 
 WHERE pid BETWEEN 7651 AND 12975
   AND pid NOT IN (SELECT pid FROM pre_forum_post WHERE pid IS NOT NULL);
 ```
