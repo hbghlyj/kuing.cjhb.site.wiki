@@ -1,31 +1,4 @@
 ```
-localhost:3306/ultrax/		https://kuing.cjhb.site/mysql/index.php?route=/table/search&db=ultrax&table=pre_forum_post
-
-   MySQL returned an empty result set (i.e. zero rows). (Query took 0.0001 seconds.)
-
-
-
-   Showing rows 0 - 24 (98 total, Query took 0.0022 seconds.)
-
-
-SET SESSION cte_max_recursion_depth = 10000;
-
-
--- Then, you can re-run your original query:
-WITH RECURSIVE number_sequence (num) AS (
-  SELECT 38234
-  UNION ALL
-  SELECT num + 1
-  FROM number_sequence
-  WHERE num < 39000
-)
-SELECT ns.num
-FROM number_sequence ns
-LEFT JOIN pre_forum_post pfp ON ns.num = pfp.pid
-WHERE pfp.pid IS NULL
-ORDER BY ns.num;
-
-
 num	
 38260	
 38273	
