@@ -1,7 +1,7 @@
 Assuming the table you want to query is named `your_table_name`, here's the MySQL query that lists rows where `pid` is between 7651 and 12975 and does not exist in the `pre_forum_post` table:
 
 ```sql
-SELECT *
+SELECT pid
 FROM pre_forum_post 
 WHERE pid BETWEEN 7651 AND 12975
   AND pid NOT IN (SELECT pid FROM pre_forum_post WHERE pid IS NOT NULL);
