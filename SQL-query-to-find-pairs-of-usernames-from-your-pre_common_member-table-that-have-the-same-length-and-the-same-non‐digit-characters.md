@@ -19,9 +19,6 @@ ON
 
 username1 | username2 
 -- | --
-hao123 | hao124
-liwei138662 | liwei186667
-lq98123 | lq11010
 singular89 | singular90
 V0021 | V3680
 xyly520 | xyly521
