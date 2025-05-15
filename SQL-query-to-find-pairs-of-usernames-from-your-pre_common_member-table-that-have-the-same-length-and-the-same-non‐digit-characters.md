@@ -11,5 +11,7 @@ JOIN
 ON 
     LENGTH(t1.username) = LENGTH(t2.username)
     AND REGEXP_REPLACE(t1.username, '[0-9]', '') = REGEXP_REPLACE(t2.username, '[0-9]', '')
+    AND REGEXP_REPLACE(t1.username, '[0-9]', '') <> ''
+    AND REGEXP_REPLACE(t2.username, '[0-9]', '') <> ''
     AND t1.uid < t2.uid;
 ```
