@@ -19,7 +19,6 @@ ON
 
 username1 | username2 
 -- | --
-singular89 | singular90
 V0021 | V3680
 xyly520 | xyly521
 xyly520 | xyly522
