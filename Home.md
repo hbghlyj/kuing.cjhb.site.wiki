@@ -1,6 +1,7 @@
 Welcome to the https://kuing.cjhb.site wiki!
 
 有用的资料：
+- [技术文档_Discuz!开放平台 - Discuz!应用中心](https://open.dismall.com/?!devdoc)
 
 - [土著人宁巴的Discuz!专栏](https://blog.csdn.net/lih062624/category_6803399.html)
 
